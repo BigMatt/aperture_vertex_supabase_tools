@@ -1,0 +1,15 @@
+# Source (read/dump)
+SRC_DB_USER=postgres.yyyyyyyyyyy
+SRC_DB_PASSWORD=[Password]
+SRC_DB_HOST=aws-1-us-east-2.pooler.supabase.com
+SRC_DB_PORT=5432
+SRC_DB_NAME=postgres
+SRC_DB_URL=postgresql://${SRC_DB_USER}:${SRC_DB_PASSWORD}@${SRC_DB_HOST}:${SRC_DB_PORT}/${SRC_DB_NAME}
+
+# Destination (write/restore)
+DST_DB_USER=postgres.xxxxxxxx
+DST_DB_PASSWORD=[Password]
+DST_DB_HOST=aws-0-us-west-2.pooler.supabase.com
+DST_DB_PORT=5432
+DST_DB_NAME=postgres
+DST_DB_URL=postgresql://${DST_DB_USER}:${DST_DB_PASSWORD}@${DST_DB_HOST}:${DST_DB_PORT}/${DST_DB_NAME}
